@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-11-26T19:31:59.000611Z",
+  "publishedAt": "2026-12-03T02:53:57.376519Z",
   "app": {
-    "version": "1.0.10",
-    "build": 11,
-    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.10/Rekapin-Setup-1.0.10.exe",
-    "sha256": "cf8c9d5ed004d171bc62f5c8436443df50f675b8bcbe32287a621f72016c27b6",
-    "size": 14694092,
-    "notes": "Laba bersih di Mini App dan /laba kini sama dengan aplikasi (laba aktual baru dipakai setelah ada dana cair). Owner bisa opname tanpa persetujuan: di aplikasi PC cukup sekali klik 'Selesai & koreksi stok', di Mini App stok langsung dikoreksi. Worker otomatis diperbarui ke v13."
+    "version": "1.0.11",
+    "build": 12,
+    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.11/Rekapin-Setup-1.0.11.exe",
+    "sha256": "0425e39e51af5e115ff77870210a44e435be0534ae05fd3ae52fec4d54b83a62",
+    "size": 14688548,
+    "notes": "Baru: menu Pembelian (stok masuk + harga beli, HPP otomatis rata-rata tertimbang, riwayat HPP bisa diubah/dihapus), persetujuan pengeluaran admin langsung dari tombol Telegram, filter tanggal bebas (hari/bulan/rentang) di Beranda, Laporan, dan Kas. Mini App: daftar stok bisa di-scroll sampai habis, tab Restock dan Dead stock. Perbaikan: edit HPP 2x sehari tidak lagi 'SKU sudah dipakai', laba bersih memakai estimasi selama belum ada dana cair. Worker otomatis diperbarui ke v14."
   },
   "templates": {
     "version": 2,

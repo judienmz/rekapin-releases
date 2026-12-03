@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-03T02:53:57.376519Z",
+  "publishedAt": "2026-12-03T03:12:08.494019Z",
   "app": {
-    "version": "1.0.11",
-    "build": 12,
-    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.11/Rekapin-Setup-1.0.11.exe",
-    "sha256": "0425e39e51af5e115ff77870210a44e435be0534ae05fd3ae52fec4d54b83a62",
-    "size": 14688548,
-    "notes": "Baru: menu Pembelian (stok masuk + harga beli, HPP otomatis rata-rata tertimbang, riwayat HPP bisa diubah/dihapus), persetujuan pengeluaran admin langsung dari tombol Telegram, filter tanggal bebas (hari/bulan/rentang) di Beranda, Laporan, dan Kas. Mini App: daftar stok bisa di-scroll sampai habis, tab Restock dan Dead stock. Perbaikan: edit HPP 2x sehari tidak lagi 'SKU sudah dipakai', laba bersih memakai estimasi selama belum ada dana cair. Worker otomatis diperbarui ke v14."
+    "version": "1.0.12",
+    "build": 13,
+    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.12/Rekapin-Setup-1.0.12.exe",
+    "sha256": "13ada0127e9e968f5a15e184704ed99920a9f943f23976f5fbc881e46e2db83b",
+    "size": 14689249,
+    "notes": "Filter tanggal di Laporan dan Kas & Biaya pindah ke kanan (Kas: sejajar dengan tab), popup kalender membuka ke sisi yang lebih lega. Penjelasan cara hitung saran restock: rata-rata terjual 30 hari terakhir, 7 hari pengaman, lead time per produk."
   },
   "templates": {
     "version": 2,

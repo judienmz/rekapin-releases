@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-03T03:12:08.494019Z",
+  "publishedAt": "2026-12-08T01:01:17.354944Z",
   "app": {
-    "version": "1.0.12",
-    "build": 13,
-    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.12/Rekapin-Setup-1.0.12.exe",
-    "sha256": "13ada0127e9e968f5a15e184704ed99920a9f943f23976f5fbc881e46e2db83b",
-    "size": 14689249,
-    "notes": "Filter tanggal di Laporan dan Kas & Biaya pindah ke kanan (Kas: sejajar dengan tab), popup kalender membuka ke sisi yang lebih lega. Penjelasan cara hitung saran restock: rata-rata terjual 30 hari terakhir, 7 hari pengaman, lead time per produk."
+    "version": "1.0.13",
+    "build": 14,
+    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.13/Rekapin-Setup-1.0.13.exe",
+    "sha256": "c893e4a5f655a9cb8b5c2877032eafadf1160c2d9c18f208f5931be430419e9d",
+    "size": 14696429,
+    "notes": "Perbaikan: pilihan akun di Laporan tampil 'undefined · undefined'. Baru: filter akun toko di Beranda (omzet, pesanan, laba, grafik, best seller, dan pesanan terbaru per akun)."
   },
   "templates": {
     "version": 2,

@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-17T02:03:00.137692Z",
+  "publishedAt": "2026-12-17T14:12:47.025882Z",
   "app": {
-    "version": "1.0.15",
-    "build": 16,
-    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.15/Rekapin-Setup-1.0.15.exe",
-    "sha256": "469c1c60eabda22346fdf3e726455cdfa50a8c14f5748ceaa3062ef1d5a4ae9c",
-    "size": 14750515,
-    "notes": "Asisten AI (MCP) lengkap: tanya semua data (batal & retur, iklan + ROAS, biaya marketplace, retur menunggu, pembelian, HPP, riwayat import) dan beri perintah (stok masuk, opname, terima retur, catat & setujui kas, import file dari folder kotak masuk). Kelola pengguna: ubah nama, peran, password/PIN, dan hapus. Pemberitahuan kalau alasan batal TikTok belum lengkap (import ulang file lama). Worker v17."
+    "version": "1.0.16",
+    "build": 17,
+    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.16/Rekapin-Setup-1.0.16.exe",
+    "sha256": "696538f286b394b1590156f505db618c4c6e2af8be79b4bac777f43cc9709687",
+    "size": 14905056,
+    "notes": "Affiliate TikTok: import file Video & Kreator (semua produk atau per produk), total GMV affiliate semua saluran vs fresh GMV, GMV video vs LIVE & etalase per kreator, layer kreator Cold/Warm/Hot, AOV/CTR/GPM dengan penjelasan istilah, export PDF. Asisten AI (MCP): laporan affiliate, cocokkan kolom saat format file berubah, kirim PDF laporan (laba rugi rentang bebas / affiliate) ke Telegram owner."
   },
   "templates": {
     "version": 3,

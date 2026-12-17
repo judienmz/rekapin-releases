@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-11-12",
   "templates": [
     {
@@ -43,6 +43,12 @@
           "names": [
             "No. Resi",
             "Tracking Number"
+          ]
+        },
+        "payment_method": {
+          "names": [
+            "Metode Pembayaran",
+            "Payment Method"
           ]
         },
         "created_at": {
@@ -293,6 +299,24 @@
         "tracking_no": {
           "names": [
             "Tracking ID"
+          ]
+        },
+        "cancel_by": {
+          "names": [
+            "Cancel By",
+            "Dibatalkan Oleh"
+          ]
+        },
+        "cancel_reason": {
+          "names": [
+            "Cancel Reason",
+            "Alasan Pembatalan"
+          ]
+        },
+        "payment_method": {
+          "names": [
+            "Payment Method",
+            "Metode Pembayaran"
           ]
         },
         "package_id": {

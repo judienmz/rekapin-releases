@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-17T14:12:47.025882Z",
+  "publishedAt": "2026-12-18T00:38:27.921487Z",
   "app": {
-    "version": "1.0.16",
-    "build": 17,
-    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.16/Rekapin-Setup-1.0.16.exe",
-    "sha256": "696538f286b394b1590156f505db618c4c6e2af8be79b4bac777f43cc9709687",
-    "size": 14905056,
-    "notes": "Affiliate TikTok: import file Video & Kreator (semua produk atau per produk), total GMV affiliate semua saluran vs fresh GMV, GMV video vs LIVE & etalase per kreator, layer kreator Cold/Warm/Hot, AOV/CTR/GPM dengan penjelasan istilah, export PDF. Asisten AI (MCP): laporan affiliate, cocokkan kolom saat format file berubah, kirim PDF laporan (laba rugi rentang bebas / affiliate) ke Telegram owner."
+    "version": "1.0.17",
+    "build": 18,
+    "url": "https://github.com/judienmz/rekapin-releases/releases/download/v1.0.17/Rekapin-Setup-1.0.17.exe",
+    "sha256": "a2cbcc9150e90f793c3fd9a88f45dd5868705e8b57db59405aeb2ced10c2bc8e",
+    "size": 14797260,
+    "notes": "Menu Affiliate dipindah ke aplikasi terpisah (tabel affiliate dihapus otomatis, data lain aman). Asisten AI (MCP) bisa minta PDF laporan laba rugi untuk tanggal & akun mana saja, dikirim ke Telegram pribadi owner."
   },
   "templates": {
     "version": 3,
